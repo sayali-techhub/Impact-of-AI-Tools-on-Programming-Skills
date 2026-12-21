@@ -1,0 +1,22 @@
+# ==============================================================================
+# Required Python Libraries for: Impact of AI Tools on Programming Skills
+#
+# HOW TO INSTALL EVERYTHING AT ONCE:
+# 1. Open your terminal / command prompt in this project folder.
+# 2. (Optional) Create & activate a virtual environment:
+#       python -m venv venv
+#       venv\Scripts\activate        (Windows)
+#       source venv/bin/activate     (Mac/Linux)
+# 3. Install all required libraries with one command:
+#       pip install -r requirements.txt
+#
+# OR install manually in one line:
+#       pip install pandas numpy scikit-learn matplotlib seaborn openpyxl
+# ==============================================================================
+
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+openpyxl>=3.1.0

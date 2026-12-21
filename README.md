@@ -20,5 +20,6 @@ This project performs exploratory data analysis (EDA), supervised classification
 
 ## How to Run Locally
 1. Install the required Python packages:
-   ```bash
    pip install -r requirements.txt
+2. Run the analysis script:
+   python research_project_complete.py

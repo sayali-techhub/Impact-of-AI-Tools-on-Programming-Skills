@@ -11,19 +11,14 @@ This project performs exploratory data analysis (EDA), supervised classification
 ## Repository Structure
 - `research_project_complete.py` — End-to-end data analysis, ML modeling, and visualization script
 - `requirements.txt` — Python dependencies required to run the project
-- `research_outputs/` — Generated visual figures (`.png`) and evaluation tables (`.csv`)
+- `figure1_ai_use.png` – `figure9_kmeans_pca.png` & `.csv` files — Generated visual figures and model evaluation tables
 
 ## Key Visual Results
-![AI Tool Usage](research_outputs/figure1_ai_use.png)
-![Classification Model Comparison](research_outputs/figure6_classification_comparison.png)
-![K-Means PCA Clusters](research_outputs/figure9_kmeans_pca.png)
+![AI Tool Usage](figure1_ai_use.png)
+![Classification Model Comparison](figure6_classification_comparison.png)
+![K-Means PCA Clusters](figure9_kmeans_pca.png)
 
 ## How to Run Locally
 1. Install the required Python packages:
    ```bash
    pip install -r requirements.txt
-   ```
-2. Run the analysis script:
-   ```bash
-   python research_project_complete.py
-   ```
